@@ -24,7 +24,7 @@ export const MONETIZATION = {
     enabled: false,
     network: 'adsense' as const,
     /** Your AdSense publisher ID, for example "ca-pub-1234567890123456". */
-    publisherId: '',
+    publisherId: 'ca-pub-3440248981982375',
     slots: {
       /** Under the header on phones and tablets. Hidden on very short screens. */
       banner: { slotId: '', width: 320, height: 50 },
